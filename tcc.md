@@ -1,5 +1,13 @@
 # Trabalhos de Conclusão de Curso (POC e MSI)
 
+## 2026.1
+- **Daniel Augusto Lopes**: Uso de LLMs na Migração de Frameworks de Testes E2E: do Selenium para o Playwright
+- **Laura Oliveira Ribeiro**: SKILL.md: Um Estudo Empírico sobre Skills de Agentes de Codificação
+- **Ana Luisa Messias Ferreira Mendes**: Analise Evolutiva De Guidelines Para Agentes  ́ De Inteligencia Artificial ˆ
+- **Lucas Silva Viana**: Análise da Eficiência de LLMs na Geração de Testes Automatizados
+- **Mateus Henrique Souza Silva**: Volatilidade de Testes de Software: Uma Análise Empírica em Repositórios Open-Source
+- **Thiago de Assis Lima**: Design, Implementação e Validação de uma Arquitetura SDUI1
+
 ## 2025.2
 - **Thiago de Assis Lima**: Análise Comparativa de Testes End-to-End Inteligência Artificial vs. Frameworks Tradicionais
 - **Lourenço Ferreira Monteiro Dias Montenegro**: Análise empírica sobre Gerenciamento de dependências usando o Dependabot
