@@ -1,5 +1,7 @@
 # Tools & Experiments
 
+## Tools
+
 ### TestMiner
 Explore testing on GitHub.
 - Repository: https://github.com/andrehora/testminer
@@ -27,6 +29,8 @@ Exploring tested paths in Python programs.
 - Repository: https://github.com/andrehora/pathspotter
 - Paper: [PathSpotter: Exploring Tested Paths to Discover Missing Tests](https://andrehora.github.io/pub/2024-fse-pathspotter.pdf), FSE 2024
 
+## Experiments
+
 ### Playlive
 Playlive runs end-to-end tests live in the browser.
 - Repository: https://github.com/andrehora/playlive
@@ -41,3 +45,12 @@ Tracks the 1,000 most-starred GitHub repositories, updated daily.
 Languages and extensions known to GitHub. Extracted from Linguist.
 - Repository: https://github.com/andrehora/gh-langs
 - Try it: https://andrehora.github.io/gh-langs
+
+### State of AI contribution policies
+AI contribution policies in the top 25,000 GitHub repositories.
+- Repository: https://github.com/andrehora/state-of-ai-policies
+- Try it: https://andrehora.github.io/state-of-ai-policies/
+
+### QuizCafe
+Play and create quizzes.
+- Try it: https://quizcafe-andrehora.vercel.app/
