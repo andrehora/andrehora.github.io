@@ -27,10 +27,10 @@ Exploring tested paths in Python programs.
 - Repository: [andrehora/pathspotter](https://github.com/andrehora/pathspotter)
 - Paper: [PathSpotter: Exploring Tested Paths to Discover Missing Tests](https://andrehora.github.io/pub/2024-fse-pathspotter.pdf), FSE 2024
 
-### Playlive
-Playlive runs end-to-end tests live in the browser.
-- Repository: [andrehora/playlive](https://github.com/andrehora/playlive)
-- Try it: [andrehora.github.io/playlive](https://andrehora.github.io/playlive)
+### LiveTest
+LiveTest runs unit and end-to-end tests in the browser.
+- Repository: [andrehora/livetest](https://github.com/andrehora/livetest)
+- Try it: [andrehora.github.io/livetest](https://andrehora.github.io/livetest)
 
 ### gh-top1k
 Tracks the 1,000 most-starred GitHub repositories, updated daily.
