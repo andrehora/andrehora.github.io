@@ -1,13 +1,15 @@
 **Andre Hora** is a professor in the [Department of Computer Science](https://dcc.ufmg.br) at [UFMG](https://ufmg.br), Brazil.
 He is member of the [Applied Software Engineering Research Group (ASERG)](http://aserg.labsoft.dcc.ufmg.br). 
 He obtained his Ph.D. in Computer Science from the [University of Lille](https://www.univ-lille.fr), France.
-Previously, he was a postdoctoral researcher at DCC/UFMG, a software developer at [Inria](https://www.inria.fr/en) (Lille, France), and a research intern at Siemens (Erlangen, Germany).
+Previously, he was a postdoctoral researcher at DCC/UFMG, a software developer at [Inria](https://www.inria.fr/en) (France), and a research intern at Siemens (Germany).
 
-> **Research interests**: Software Testing, Software Evolution, Software Maintenance, Mining Software Repositories
+**Research interests**: Software Testing, Software Evolution, Software Maintenance, Mining Software Repositories
 
-> **Contact:** andrehoraa [at] gmail [dot] com • andrehora [at] dcc [dot] ufmg [dot] br
+**Contact:** andrehoraa [at] gmail [dot] com • andrehora [at] dcc [dot] ufmg [dot] br
 
-> **See also:** [Google Scholar](https://scholar.google.com.br/citations?user=2fwfYtQAAAAJ&hl=en) • [Researchr](https://conf.researchr.org/profile/conf/andrehora) • [DBLP](https://dblp.org/pid/54/7440.html) • [Research Gate](https://www.researchgate.net/profile/Andre_Hora) • [Lattes](http://lattes.cnpq.br/4957418183504876) • [CSIndexbr](https://csindexbr.org/authors.html?p=Andre-Hora) • [DCC profile](https://dcc.ufmg.br/professor/andre-cavalcante-hora) • [SlideShare](https://www.slideshare.net/andrehoraa) • [Teaching](teaching.md)  • [TCC](tcc.md) • [Tools](tools.md)
+- **Pages:** [Students](students.md) • [Teaching](teaching.md) • [TCC](tcc.md) • [Tools](tools.md)
+
+- **See also:** [Google Scholar](https://scholar.google.com.br/citations?user=2fwfYtQAAAAJ&hl=en) • [DBLP](https://dblp.org/pid/54/7440.html) • [Lattes](http://lattes.cnpq.br/4957418183504876) • [Researchr](https://conf.researchr.org/profile/conf/andrehora) • [DCC/UFMG](https://dcc.ufmg.br/professor/andre-cavalcante-hora) • [SlideShare](https://www.slideshare.net/andrehoraa)
 
 ## News
 
@@ -40,21 +42,6 @@ Previously, he was a postdoctoral researcher at DCC/UFMG, a software developer a
 - Jan, 2025, Paper accepted - MSR 2025: [What Do Contribution Guidelines Say About Software Testing?](https://andrehora.github.io/pub/2025-msr-test-documentation.pdf)
 - Jan, 2025, Paper accepted - MSR 2025, Data and Tools Showcase Track: [TestMigrationsInPy: A Dataset of Test Migrations from Unittest to Pytest](https://andrehora.github.io/pub/2025-msr-testmigrationsinpy.pdf)
 - Jan, 2025, Paper accepted - AST 2025: [Exceptional Behaviors: How Frequently Are They Tested?](https://andrehora.github.io/pub/2025-ast-exceptional-behaviors.pdf)
-- Dec, 2024, PC Member - [ISSTA 2025, Tool Demonstrations Track](https://conf.researchr.org/home/issta-2025)
-- Oct, 2024: Paper accepted - Empirical Software Engineering: [How and Why Developers Implement OS-Specific Tests](https://andrehora.github.io/pub/2025-emse-os-specific-tests.pdf)
-- Sep, 2024: PC Member - [MSR 2025](https://2025.msrconf.org)
-- Aug, 2024, PC Member - [ICSE 2025, Demonstrations Track](https://conf.researchr.org/home/icse-2025)
-- Apr, 2024, Paper accepted - FSE 2024, Ideas, Visions and Reflections Track: [Test Polarity: Detecting Positive and Negative Tests](https://andrehora.github.io/pub/2024-fse-test-polarity.pdf)
-- Apr, 2024, Paper accepted - FSE 2024, Ideas, Visions and Reflections Track: [Monitoring the Execution of 14K Tests: Methods Tend to Have One
-  Path that Is Significantly More Executed](https://andrehora.github.io/pub/2024-fse-tested-paths.pdf)
-- Apr, 2024, Paper accepted - FSE 2024, Ideas, Visions and Reflections Track: [Predicting Test Results without Execution](https://andrehora.github.io/pub/2024-fse-predicting-test-result-gpt4.pdf)
-- Apr, 2024, Paper accepted - FSE 2024, Demonstrations Track: [PathSpotter: Exploring Tested Paths to Discover Missing Tests](https://andrehora.github.io/pub/2024-fse-pathspotter.pdf)
-- Mar, 2024, PC Member - [ECOOP/ISSTA 2024, Tool Demonstrations Track](https://conf.researchr.org/home/issta-ecoop-2024)
-- Jan, 2024, Paper accepted - ICSE 2024, Demonstrations Track: [SpotFlow: Tracking Method Calls and States at Runtime](https://andrehora.github.io/pub/2024-icse-spotflow.pdf)
-- Jan, 2024, Paper accepted - MSR 2024: [Availability and Usage of Platform-Specific APIs: A First
-  Empirical Study](https://andrehora.github.io/pub/2024-msr-ptaform-specific-apis.pdf)
-- Jan, 2024, Paper accepted - MSR 2024, Data and Tools Showcase Track: [TestDossier: A Dataset of Tested Values Automatically Extracted
-  from Test Execution](https://andrehora.github.io/pub/2024-msr-testdossier.pdf)
 
 ## Awards
 
