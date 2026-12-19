@@ -3,13 +3,13 @@ He is member of the [Applied Software Engineering Research Group (ASERG)](http:/
 He obtained his Ph.D. in Computer Science from the [University of Lille](https://www.univ-lille.fr), France.
 Previously, he was a postdoctoral researcher at DCC/UFMG, a software developer at [Inria](https://www.inria.fr/en) (France), and a research intern at Siemens (Germany).
 
-**Research interests**: Software Testing, Software Evolution, Software Maintenance, Mining Software Repositories
+> **Research**: Software Testing, Software Evolution, Software Maintenance, Mining Software Repositories
 
-**Contact:** andrehoraa [at] gmail [dot] com • andrehora [at] dcc [dot] ufmg [dot] br
+> **Contact:** andrehoraa [at] gmail [dot] com • andrehora [at] dcc [dot] ufmg [dot] br
 
-- **Pages:** [Students](students.md) • [Teaching](teaching.md) • [TCC](tcc.md) • [Tools](tools.md)
+> **Pages:** [Students](students.md) • [Teaching](teaching.md) • [TCC](tcc.md) • [Tools](tools.md)
 
-- **See also:** [Google Scholar](https://scholar.google.com.br/citations?user=2fwfYtQAAAAJ&hl=en) • [DBLP](https://dblp.org/pid/54/7440.html) • [Lattes](http://lattes.cnpq.br/4957418183504876) • [Researchr](https://conf.researchr.org/profile/conf/andrehora) • [DCC/UFMG](https://dcc.ufmg.br/professor/andre-cavalcante-hora) • [SlideShare](https://www.slideshare.net/andrehoraa)
+> **See also:** [Google Scholar](https://scholar.google.com.br/citations?user=2fwfYtQAAAAJ&hl=en) • [DBLP](https://dblp.org/pid/54/7440.html) • [Lattes](http://lattes.cnpq.br/4957418183504876) • [Researchr](https://conf.researchr.org/profile/conf/andrehora) • [DCC/UFMG](https://dcc.ufmg.br/professor/andre-cavalcante-hora) • [SlideShare](https://www.slideshare.net/andrehoraa)
 
 ## News
 
